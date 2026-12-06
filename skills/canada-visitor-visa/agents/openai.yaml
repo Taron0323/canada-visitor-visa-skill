@@ -1,0 +1,4 @@
+interface:
+  display_name: "加拿大访客签证助手"
+  short_description: "整理赴加拿大参会访客签证材料、核对官方流程并追踪真实递交状态"
+  default_prompt: "请使用 $canada-visitor-visa，先核对当前官方要求和我的实际材料，再推进加拿大参会访客签证申请。"
